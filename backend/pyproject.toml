@@ -1,0 +1,13 @@
+[project]
+name = "leetcode-daily-backend"
+version = "1.0.0"
+description = "LeetCode 每日刷题系统后端"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi==0.104.1",
+    "uvicorn[standard]==0.24.0",
+    "httpx==0.25.2",
+    "python-dotenv==1.0.0",
+    "pydantic==2.5.0",
+    "aiofiles==23.2.1",
+]
